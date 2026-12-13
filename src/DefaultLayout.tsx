@@ -2,8 +2,8 @@ import './DefaultLayout.css'
 import { Outlet } from 'react-router'
 
 // componentes
-import Header from './assets/components/Header'
-import Footer from './assets/components/Footer'
+import Header from './components/Header'
+import Footer from './components/Footer'
 
 // tipo que salva todas as props que são passadas no main.tsx
 type LayoutProp = {

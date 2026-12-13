@@ -6,6 +6,7 @@ import DefaultLayout from "./DefaultLayout";
 const root: Container = document.getElementById("root")!;
 
 import { pages } from './libs/routes';
+import NotFound from './assets/pages/NotFound';
 
 ReactDOM.createRoot(root).render(
   <BrowserRouter>
@@ -17,7 +18,7 @@ ReactDOM.createRoot(root).render(
       ))}
 
       <Route path='' element={<Navigate to={'/home'} replace/>} />
-      <Route path="*" element={<div>404</div>} />
+      <Route path="*" element={<NotFound/>} />
     </Routes>
   </BrowserRouter>,
 );
