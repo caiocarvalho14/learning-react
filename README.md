@@ -1,1 +1,1 @@
-# Learning Reasct - Repositório de Aprendizado com React
+# Learning React - Repositório de Aprendizado com React
