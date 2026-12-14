@@ -19,7 +19,7 @@ export default function DefaultLayout(prop: LayoutProp) {
         <main className='flex justify-center min-h-222'>
           <div className='container p-7 border-x border-dashed border-blue-900 '>
 
-            <div className='border-b border-blue-900 border-dashed mb-10'>
+            <div className='border-b border-blue-900 border-dashed mb-5'>
               <SplitText
                 text={prop.title}
                 className="text-2xl font-semibold text-center"
